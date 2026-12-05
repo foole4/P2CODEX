@@ -7,3 +7,7 @@
 - [XML-файлы билдов](lich-budget)
 
 Скопируй строку из TXT нужного этапа в **Import/Export Build → Build Sharing → Import** в PoB2.
+
+## Группа из шести
+
+[Party Builds](Party%20Builds/README.md) — два ДД через молнию, четыре саппорта, групповые расчёты и пустой шаблон PoB2 с эффектами Party.
